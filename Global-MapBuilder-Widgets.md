@@ -147,9 +147,9 @@ This widget is used by MapBuilder to calculate the land cover composition for an
 | Widget Name     |landcover.json|
 | -----------     |---|
 | Description     |This widget is used to calculate the land cover composition for your area of interest|
-| DatasetID       |4f633c1b-af4c-435a-af01-4bba913f5041|
-| WidgetID        |0734ba0a-3a6c-4388-aa4a-5871791b1d1f|
-| API Widget Link |https://production-api.globalforestwatch.org/v1/dataset/4f633c1b-af4c-435a-af01-4bba913f5041/widget/0734ba0a-3a6c-4388-aa4a-5871791b1d1f|
+| DatasetID       |aa640197-7d85-424f-be58-3ce7a44ea7b3|
+| WidgetID        |1b84364d-0efd-4d60-81ef-870f7d13ee7b|
+| API Widget Link |https://production-api.globalforestwatch.org/v1/dataset/aa640197-7d85-424f-be58-3ce7a44ea7b3/widget/1b84364d-0efd-4d60-81ef-870f7d13ee7b|
 | VEGA Analysis Url|https://production-api.globalforestwatch.org/v1/landcover?layer=gfw-landcover-2015|
 | Parameters to Pass|geostore, layer|
 | Analysis Endpoint |https://production-api.globalforestwatch.org/v1/landcover?geostore=e681dbf977e74062421db20b9cb05330&layer=gfw-landcover-2015
