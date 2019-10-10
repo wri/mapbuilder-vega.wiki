@@ -23,7 +23,7 @@ This widget is used by MapBuilder to display results for aggregated tree cover l
 | Description     |This widget is used to calculate aggregated tree cover loss|
 | DatasetID       |a97036a8-5526-4b85-8ffb-9ee2cdd9b34a|
 | WidgetID        |95c2c559-ca78-4b7a-b18b-7b2bca14ce83|
-| API Widget Link |https://production-api.globalforestwatch.org/v1/dataset/a97036a8-5526-4b85-8ffb-9ee2cdd9b34a/widget/95c2c559-ca78-4b7a-b18b-7b2bca14ce833|
+| API Widget Link |https://production-api.globalforestwatch.org/v1/dataset/a97036a8-5526-4b85-8ffb-9ee2cdd9b34a/widget/95c2c559-ca78-4b7a-b18b-7b2bca14ce83|
 | VEGA Analysis Url|https://production-api.globalforestwatch.org/v1/umd-loss-gain?|
 | Parameters to Pass|period,tresh,geostore|
 | Analysis Endpoint |https://production-api.globalforestwatch.org/v1/umd-loss-gain?period=2001-01-01,2018-12-31&geostore=502aa120e1b3cf334a8312e232275a52&thresh=30|
