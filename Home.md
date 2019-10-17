@@ -1,4 +1,4 @@
-For general documentation and guidance on Vega please consult the [vega documentation](https://vega.github.io/vega/docs/). The Vega github also includes a built in [editor](https://vega.github.io/editor/#/).
+For general documentation and guidance on Vega please consult the [vega documentation](https://vega.github.io/vega/docs/). The Vega github also includes a built in [editor](https://vega.github.io/editor/#/) which is helpful for developing widgets.
 
 You can also find working examples of Vegas used in MapBuilder in this repository. To use the widgets in this repository in the editor you will need copy the configuration and then make sure you append the appropriate parameters to the url in order to get a working call to the API. Documentation on the parameters to pass for each widget is available here:
 
