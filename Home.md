@@ -46,3 +46,34 @@ MapBuilder uses [signal](https://vega.github.io/vega/docs/signals/) to support t
     }
 ```
 
+The language should flow down and cause the other components of the widget to be translated. For example, I could have x-axis and y-axis labels which are dependent on my signal as shown below:
+
+```JSON
+    {
+      "name": "language",
+      "value": "en",
+      "bind": {
+        "input": "hidden",
+        "name":" ",
+        "options": [
+          "fr",
+          "ka",
+          "es",
+          "en",
+          "pt",
+          "zh",
+          "id"
+        ]
+      }
+    },
+    {
+      "name": "ylabel",
+      "value": "Gross carbon emissions (t CO2)",
+      "update":"if(language=='en','Gross carbon emissions (t CO2)', if(language=='fr','Émissions brutes de carbone (en tonnes de CO2)',if(language=='es','Emisiones de carbono brutas (t CO2)',if(language=='pt','Emissões de carbono brutas (CO₂ t)',if(language=='ka','ნახშირის საერთო ემისია (ტ CO2)',if(language=='zh','总碳排放量 (t吨 二氧化碳 CO2)','Emisi karbon kotor (t CO2)'))))))"
+    },
+    {
+      "name": "xlabel",
+      "value": "Year",
+      "update": "if(language=='en','Year', if(language=='fr','Année',if(language=='es','Año',if(language=='pt','Ano',if(language=='ka','წელი',if(language=='zh','年','Tahun'))))))"
+    }
+```
