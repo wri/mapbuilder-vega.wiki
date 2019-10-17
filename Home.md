@@ -85,4 +85,30 @@ The language should flow down and cause the other components of the widget to be
 ```
 ## Resizing Widgets
 
-The section below highlights best practices for ensuring that widgets dynamically resize in reports. It is important to make sure the height and width of the marks used in your widget is not hard-coded in order to allow for resizing. 
+The section below highlights best practices for ensuring that widgets dynamically resize in reports. It is important to make sure the height and width of the marks used in your widget is not hard-coded in order to allow for resizing. The sections highlight best practices for ensuring that pie, bar, line, and badge charts resize appropriately. 
+
+### Bar & Line
+
+For bar and line charts the default settings available in the [Vega Examples(https://vega.github.io/vega/examples/)support dynamic resizing of charts. Please ensure that the chart is set so that the scale are set based on a specific widget height as shown below:
+
+```JSON
+        {
+            "name": "x",
+            "type": "band",
+            "range": "width",
+            "domain": {
+                "data": "table",
+                "field": "year"
+            },
+            "padding": 0.3
+        },
+        {
+            "name": "y",
+            "type": "linear",
+            "range": "height",
+            "domain": {
+                "data": "table",
+                "field": "co2LossByYear"
+            }
+        }
+```
