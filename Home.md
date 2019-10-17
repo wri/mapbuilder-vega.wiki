@@ -46,7 +46,7 @@ MapBuilder uses [signal](https://vega.github.io/vega/docs/signals/) to support t
     }
 ```
 
-The language should flow down and cause the other components of the widget to be translated. For example, I could have x-axis and y-axis labels which are dependent on my signal as shown below:
+The language should flow down and cause the other components of the widget to be translated. For example, I could have x-axis and y-axis labels signals which are dependent on my signal as shown below:
 
 ```JSON
     {
