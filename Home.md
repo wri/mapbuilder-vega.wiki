@@ -8,7 +8,7 @@ All MapBuilder should include the following rules:
 * `"background":"white"`
 * `"width":"240px"` (the width should not be larger than 290px as this will result in the widget overrunning the layer panel. 
 * `"height":"300px"` (the height should not be larger than 290px as this will also result in the widget not fitting properly in the layer panel. B
-* 
+* `"padding":"2px"` (all widgets should include at least 2px of padding)
 
 Below is an example configuration for the widget:
 
