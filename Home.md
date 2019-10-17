@@ -83,3 +83,6 @@ The language should flow down and cause the other components of the widget to be
       "update": "if(language=='en','Year', if(language=='fr','Année',if(language=='es','Año',if(language=='pt','Ano',if(language=='ka','წელი',if(language=='zh','年','Tahun'))))))"
     }
 ```
+## Resizing Widgets
+
+The section below highlights best practices for ensuring that widgets dynamically resize in reports. It is important to make sure the height and width of the marks used in your widget is not hard-coded in order to allow for resizing. 
