@@ -89,7 +89,7 @@ The section below highlights best practices for ensuring that widgets dynamicall
 
 ### Bar & Line
 
-For bar and line charts the default settings available in the [Vega Examples](https://vega.github.io/vega/examples/)support dynamic resizing of charts. Please ensure that the chart is set so that the scale are set based on a specific widget height as shown below:
+For bar and line charts the default settings available in the [Vega Examples](https://vega.github.io/vega/examples/) support dynamic resizing of charts. Please ensure that the chart is set so that the scale are set based on a specific widget height as shown below:
 
 ```JSON
         {
