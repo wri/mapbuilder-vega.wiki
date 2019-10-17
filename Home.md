@@ -147,3 +147,25 @@ Other working examples are available on the Vega github:
 * Stacked bar chart: https://vega.github.io/vega/examples/stacked-bar-chart/
 * Grouped bar chart: https://vega.github.io/vega/examples/grouped-bar-chart/
 * Line chart: https://vega.github.io/vega/examples/line-chart/
+
+## Pie charts
+
+In order for a pie chart to resize dynamically the values of the `"x"`, `"y"` and `"outerRadius"` for the arc mark should be based on a signal which references the width and height of the chart. In the example below, the x, y, and outter radius are all equal to the width or height divided by 2.
+
+***JSON
+[
+    {
+      "type": "arc",
+      "from": {"data": "table_viz"},
+      "encode": {
+        "enter": {
+          "fill": {"scale": "color", "field": {"signal": "language"}},
+          "x": { "signal":"width / 2"},
+          "stroke": {"value": "white"},
+          "strokewidth": {"value": 0.5},
+          "y": { "signal":"height / 2"},
+          "startAngle": {"field": "startAngle"},
+          "endAngle": {"field": "endAngle"},
+          "outerRadius":{ "signal":"height / 2"}
+      }}}]
+***
