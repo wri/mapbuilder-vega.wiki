@@ -152,7 +152,7 @@ Other working examples are available on the Vega github:
 
 In order for a pie chart to resize dynamically the values of the `"x"`, `"y"` and `"outerRadius"` for the arc mark should be based on a signal which references the width and height of the chart. In the example below, the x, y, and outter radius are all equal to the width or height divided by 2.
 
-***JSON
+```JSON
 [
     {
       "type": "arc",
@@ -168,4 +168,4 @@ In order for a pie chart to resize dynamically the values of the `"x"`, `"y"` an
           "endAngle": {"field": "endAngle"},
           "outerRadius":{ "signal":"height / 2"}
       }}}]
-***
+```
