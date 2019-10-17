@@ -1,3 +1,9 @@
+For general documentation and guidance on Vega please consult the [vega documentation](https://vega.github.io/vega/docs/). The Vega github also includes a built in [editor](https://vega.github.io/editor/#/).
+
+You can also find working examples of Vegas used in MapBuilder in this repository. To use the widgets in this repository in the editor you will need copy the configuration and then make sure you append the appropriate parameters to the url in order to get a working call to the API. Documentation on the parameters to pass for each widget is available here:
+
+* Global MapBuilder Widgets: [https://github.com/wri/mapbuilder-vega/wiki/Global-MapBuilder-Widgets](https://github.com/wri/mapbuilder-vega/wiki/Global-MapBuilder-Widgets)
+
 The section below highlights best practices for building Vega Widgets using MapBuilder. All Vega widgets included in MapBuilder should support dynamic resizing based on the height and width of the vega since widgets are dynamically resized in the MapBuilder report. 
 
 ## General Specification Settings
