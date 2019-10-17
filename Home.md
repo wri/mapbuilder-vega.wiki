@@ -150,7 +150,7 @@ Other working examples are available on the Vega github:
 
 ## Pie charts
 
-In order for a pie chart to resize dynamically the values of the `"x"`, `"y"` and `"outerRadius"` for the arc mark should be based on a signal which references the width and height of the chart. In the example below, the `"x"`, `"y"` and `"outerRadius"` marks are equal to the width or height divided by 2.
+In order for a pie chart to resize dynamically the values of the `"x"`, `"y"` and `"outerRadius"` for the [arc](https://vega.github.io/vega/docs/marks/arc/) mark should be based on a signal which references the width and height of the chart. In the example below, the `"x"`, `"y"` and `"outerRadius"` marks are equal to the width or height divided by 2.
 
 ```JSON
 [
@@ -168,4 +168,131 @@ In order for a pie chart to resize dynamically the values of the `"x"`, `"y"` an
           "endAngle": {"field": "endAngle"},
           "outerRadius":{ "signal":"height / 2"}
       }}}]
+```
+
+## Badge charts
+
+Badge charts typically include a rectangle marks and text marks. In order to allow for dynamic resizing, the positioning of the marks (`x` and `y`) should always be based on a signal which references the `width` or `height` marks. An example of this in fires badge chart is shown below:
+
+```JSON
+"marks": [
+{
+"type": "rect",
+"encode": {
+"enter": {
+"y": {
+"signal": "height/7"
+},
+"height": {
+"signal": "height/1.2"
+},
+"width": {
+"signal": "width/1.2"
+},
+"x": {
+"signal": "width/13"
+},
+"stroke": {
+"value": "#F0AB00"
+},
+"fill": {
+"value": "white"
+},
+"strokeWidth": {
+"value": 4
+}
+}
+}
+},
+{
+"type": "text",
+"from": {
+"data": "table"
+},
+"encode": {
+"enter": {
+"x": {
+"signal": "width/2"
+},
+"y": {
+"signal": "height/1.7"
+},
+"align": {
+"value": "center"
+},
+"baseline": {
+"value": "middle"
+},
+"text": {
+"signal": "fires"
+},
+"fontSize": {
+"value": 17
+}
+}
+}
+},
+{
+"type": "text",
+"from": {
+"data": "table"
+},
+"encode": {
+"enter": {
+"x": {
+"signal": "width/2"
+},
+"y": {
+"signal": "height/1.3"
+},
+"align": {
+"value": "center"
+},
+"baseline": {
+"value": "middle"
+},
+"text": {
+"signal": "days"
+},
+"fontSize": {
+"value": 17
+}
+}
+}
+},
+{
+"type": "text",
+"from": {
+"data": "table"
+},
+"encode": {
+"enter": {
+"x": {
+"signal": "width/2"
+},
+"y": {
+"signal": "height/2.7"
+},
+"align": {
+"value": "center"
+},
+"fontSize": {
+"value": 40
+},
+"fontWeight": {
+"value": "bold"
+},
+"baseline": {
+"value": "middle"
+},
+"text": {
+"field": "fire_count"
+},
+"fill": {
+"value": "#E94E02"
+}
+}
+}
+}
+]
 ```
