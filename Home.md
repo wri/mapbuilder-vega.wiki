@@ -172,7 +172,9 @@ In order for a pie chart to resize dynamically the values of the `"x"`, `"y"` an
 
 ## Badge charts
 
-Badge charts typically include a rectangle marks and text marks. In order to allow for dynamic resizing, the positioning of the marks (`x` and `y`) should always be based on a signal which references the `width` or `height` marks. An example of this in fires badge chart is shown below:
+Badge charts typically include a rectangle marks and text marks. In order to allow for dynamic resizing, the positioning of the marks (`x` and `y`) should always be based on a signal which references the `width` or `height` of the chart. Note the signal should only include division and should not include addition. Using division will ensure that the positioning is proportional to the width and height of the widget. 
+
+An example of this for the fires badge chart used in MapBuilder is shown below:
 
 ```JSON
 "marks": [
