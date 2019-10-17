@@ -9,7 +9,7 @@ All MapBuilder should include the following rules:
 * `"width":"240px"` (the width should not be larger than 290px as this will result in the widget overrunning the layer panel. 
 * `"height":"300px"` (the height should not be larger than 290px as this will also result in the widget not fitting properly in the layer panel. Below is an example configuration for the widget:
 
-```JSON
+```.json
 "width": 240,
 "height": 340,
 "padding":2,
