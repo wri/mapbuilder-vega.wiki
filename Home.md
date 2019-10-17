@@ -3,6 +3,7 @@ Click [here](https://github.com/wri/mapbuilder-vega/wiki/Global-MapBuilder-Widge
 The section below highlights best practices for building Vega Widgets using MapBuilder. All Vega widgets included in MapBuilder should support dynamic resizing based on the height and width of the vega since widgets are dynamically resized in the MapBuilder report.
 
 All MapBuilder should include the following rules:
+
 * `"autosize":"fit"`
 * `"background":"white"`
 * `"width":"240px"` (the width should not be larger than 290px as this will result in the widget overrunning the layer panel. 
