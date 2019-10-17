@@ -1,4 +1,4 @@
-The section below highlights best practices for building Vega Widgets using MapBuilder. All Vega widgets included in MapBuilder should support dynamic resizing based on the height and width of the vega since widgets are dynamically resized in the MapBuilder report. The name for the bind should also be set to `" "`. This will ensure that the bind is not visible in the widget.
+The section below highlights best practices for building Vega Widgets using MapBuilder. All Vega widgets included in MapBuilder should support dynamic resizing based on the height and width of the vega since widgets are dynamically resized in the MapBuilder report. 
 
 ## General Specification Settings
 
@@ -24,7 +24,7 @@ Click [here](https://github.com/wri/mapbuilder-vega/wiki/Global-MapBuilder-Widge
 
 ## Signals / Translations
 
-MapBuilder uses [signal](https://vega.github.io/vega/docs/signals/) to support translations of widgets into Multiple languages. MapBuilder passes a language value to the language signal in a widget. Thus, if you wish to translate your widget into multiple languages you must include a `signal` named `language`. Below is an example of such a signal. The input for the signal should always be set to `hidden`so that is not visible and the language signal should include a bind which specifies the supported languages.
+MapBuilder uses [signal](https://vega.github.io/vega/docs/signals/) to support translations of widgets into Multiple languages. MapBuilder passes a language value to the language signal in a widget. Thus, if you wish to translate your widget into multiple languages you must include a `signal` named `language`. Below is an example of such a signal. The input for the signal should always be set to `hidden`so that is not visible and the language signal should include a bind which specifies the supported languages. The name for the bind should also be set to `" "`. This will ensure that the bind is not visible in the widget.
 
 ```JSON
     {
