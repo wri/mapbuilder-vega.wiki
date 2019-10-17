@@ -83,6 +83,12 @@ The language should flow down and cause the other components of the widget to be
       "update": "if(language=='en','Year', if(language=='fr','Année',if(language=='es','Año',if(language=='pt','Ano',if(language=='ka','წელი',if(language=='zh','年','Tahun'))))))"
     }
 ```
+You can also use the lanaguage signal to make a tooltip available in multiple languages as shown below:
+
+```JSON
+"tooltip": {"signal": "if(language=='en',datum.en + ' : ' + format(datum.result, ',.0f') + ' ha',if(language=='fr',datum.fr + ' : ' + format(datum.result, ',.0f') + ' ha',if(language=='es',datum.es + ' : ' + format(datum.result, ',.0f') + ' ha',if(language=='pt',datum.pt + ' : ' + format(datum.result, ',.0f') + ' ha',if(language=='ka',datum.ka + ' : ' + format(datum.result, ',.0f') + ' ha',if(language=='id',datum.id + ' : ' + format(datum.result, ',.0f') + ' ha',datum.zh + ' : ' + format(datum.result, ',.0f') + ' ha'))))))"}}
+```
+
 ## Resizing Widgets
 
 The section below highlights best practices for ensuring that widgets dynamically resize in reports. It is important to make sure the height and width of the marks used in your widget is not hard-coded in order to allow for resizing. The sections highlight best practices for ensuring that pie, bar, line, and badge charts resize appropriately. 
