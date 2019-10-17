@@ -22,7 +22,7 @@ Below is an example configuration for the widget:
 
 Click [here](https://github.com/wri/mapbuilder-vega/wiki/Global-MapBuilder-Widgets) for more information on MapBuilder Global Analysis widgets.
 
-## Signals
+## Signals / Translations
 
 MapBuilder uses [signal](https://vega.github.io/vega/docs/signals/) to support translations of widgets into Multiple languages. MapBuilder passes a language value to the language signal in a widget. Thus, if you wish to translate your widget into multiple languages you must include a `signal` named `language`. Below is an example of such a signal. The input for the signal should always be set to `hidden`so that is not visible and the language signal should include a bind which specifies the supported languages.
 
