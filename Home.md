@@ -11,10 +11,10 @@ All MapBuilder should include the following rules:
 
 ```JSON
 "width": 240,
-  "height": 340,
-  "padding":2,
-  "background": "white",
-  "autosize":"fit"
+"height": 340,
+"padding":2,
+"background": "white",
+"autosize":"fit"
 ```
 
 
