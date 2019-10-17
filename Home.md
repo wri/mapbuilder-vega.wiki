@@ -89,9 +89,12 @@ The section below highlights best practices for ensuring that widgets dynamicall
 
 ### Bar & Line
 
-For bar and line charts the default settings available in the [Vega Examples](https://vega.github.io/vega/examples/) support dynamic resizing of charts. Please ensure that the chart is set so that the scale are set based on a specific widget height as shown below:
+For bar and line charts the default settings available in the [Vega Examples](https://vega.github.io/vega/examples/) support dynamic resizing of charts. Please ensure that the chart is set so that the [Scale ranges](https://vega.github.io/vega/docs/scales/#range) are configured to `width` or `height`. This will ensure that the axes size is equal to width of the vega and will resize when the width is changed. 
+
+An example of this is shown below: 
 
 ```JSON
+       "scales": [
         {
             "name": "x",
             "type": "band",
@@ -111,4 +114,30 @@ For bar and line charts the default settings available in the [Vega Examples](ht
                 "field": "co2LossByYear"
             }
         }
+    ],
+    "axes": [
+        {
+            "orient": "bottom",
+            "scale": "x",
+            "labelBound": true,
+            "labelAngle": -90,
+            "labelAlign": "right",
+            "labelBaseline":"middle"
+        },
+        {
+            "orient": "left",
+            "scale": "y",
+            "tickCount": 5,
+            "format": ",.0f",
+            "grid":true,
+            "gridOpacity":0.6
+        }
+    ]
 ```
+
+Other working examples are available on the Vega github:
+
+* Bar chart: https://vega.github.io/vega/examples/bar-chart/
+* Stacked bar chart: https://vega.github.io/vega/examples/stacked-bar-chart/
+* Grouped bar chart: https://vega.github.io/vega/examples/grouped-bar-chart/
+* Line chart: https://vega.github.io/vega/examples/line-chart/
