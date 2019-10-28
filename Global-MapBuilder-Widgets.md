@@ -68,7 +68,7 @@ This widget is used by MapBuilder to calculate tree cover loss in Intact Forest 
 | API Widget Link |https://production-api.globalforestwatch.org/v1/dataset/d7287e09-77b5-4885-a88d-8df715cb7b67/widget/2083a1bc-440d-43fe-8b50-ff9918a37c57|
 | VEGA Analysis Url|https://production-api.globalforestwatch.org/v1/loss-by-landcover?|
 | Parameters to Pass|period,tresh,geostore,layer|
-| Analysis Endpoint |https://api.resourcewatch.org/v1/widget/2083a1bc-440d-43fe-8b50-ff9918a37c57?period=2001-01-01,2018-12-31&geostore=30162bca77fb7d761578557e88fb9384&thresh=30&layer=ifl2000
+| Analysis Endpoint |https://production-api.globalforestwatch.org/v1/loss-by-landcover?period=2001-01-01,2018-12-31&geostore=30162bca77fb7d761578557e88fb9384&thresh=30&layer=ifl2000
 
 #### Tree Cover Loss by Land Cover Class
 
