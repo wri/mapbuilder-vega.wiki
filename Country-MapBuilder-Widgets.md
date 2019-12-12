@@ -8,7 +8,7 @@ The tables below provide a summary of the country analysis which have been devel
 
 | Country      |Atlas| Analysis             | WidgetID |
 | ----------- |---| --------------------- |----------|
-| Liberia     |https://lbr.forest-atlas.org/| Land Cover Composition |f870684d-e59f-413e-b4e6-21dd52937244|
+| Liberia     |https://lbr.forest-atlas.org/| Land Cover Composition (Liberia) |f870684d-e59f-413e-b4e6-21dd52937244|
 | Ethiopia  |http://eth.restorationatlas.org/| Land use-land cover in areas with combined potential|22aeebf0-d82c-4656-9cbe-6f1ac62c9006|
 | Ethiopia  |http://eth.restorationatlas.org/| Slope in areas with combined potential|83ceb30a-ce4f-44e4-a3da-442008eb8979|
 | Ethiopia  |http://eth.restorationatlas.org/| Population density in areas with combined potential|b5bd1739-12c6-4e12-8e6e-bba11034db57|
