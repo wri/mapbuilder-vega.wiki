@@ -4,7 +4,7 @@ All widgets make use of the ArcGIS Proxy service developed in the GFW API, the p
 
 All country analysis only require that MapBuilder pass a geostore to analysis endpoint used in the vega. Thus, these analysis do not include any uiparams or params. 
 
-The tables below provide a summary of the country analysis which have been developed, the analysis name, and the Widget IDs for the Analysis and atlas where it the custom widget is used.
+The tables below provide a summary of the country analysis which have been developed, the analysis name, and the Widget IDs for the Analysis and atlas where the custom widget is used.
 
 | Country      |Atlas| Analysis             | WidgetID |
 | ----------- |---| --------------------- |----------|
