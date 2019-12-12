@@ -2,7 +2,23 @@ This page provides an overview of the country / national widgets which have been
 
 All widgets make use of the ArcGIS Proxy service developed in the GFW API, the proxy make calls to ArcGIS Server using the GFW geostore. The proxy fetches the geostore geometry, converts it ESRI JSON and projects it into Web Mercator projections and forwards the call to ArcGIS server. It returns the ArcGIS server response. In its current configuration, the proxy only supports making calls to the compute histogram endpoint in the GFW API. For more information on how to use the ArcGIS Proxy please consult the documentation on the proxy. https://github.com/gfw-api/arcgis-proxy
 
-To date, the following custom country widgets have been developed. All country analysis require that MapBuilder pass a geostore to analysis endpoint used in the vega. Thus, these analysis do not include any uiparams or params.
+All country analysis only require that MapBuilder pass a geostore to analysis endpoint used in the vega. Thus, these analysis do not include any uiparams or params. 
+
+The tables below provide a summary of the country analysis which have been developed, the analysis name, and the Widget IDs for the Analysis. The VEGA configurations for these widgets are also saved in the API. 
+
+| Country      | Analysis             | WidgetID |
+| ----------- | --------------------- |----------|
+| Liberia     | Land Cover Composition |f870684d-e59f-413e-b4e6-21dd52937244|
+| Ethiopia  | Land use-land cover in areas with combined potential|22aeebf0-d82c-4656-9cbe-6f1ac62c9006|
+| Ethiopia  | Slope in areas with combined potential|83ceb30a-ce4f-44e4-a3da-442008eb8979|
+| Ethiopia  | Population density in areas with combined potential|b5bd1739-12c6-4e12-8e6e-bba11034db57|
+| Ethiopia  |Tree cover in areas with combined potential|b1460ee1-bd54-4d61-a44c-5ca80b50c5e7|
+| Ethiopia  |Average annual rainfall in areas with combined potential|a329302f-a6a8-4f83-9258-802a0f0be401|
+| Georgia  |Aspect in Forested Areas|dc01a94a-58d5-4835-9277-7244399bece3|
+| Georgia  |Elevation in Forested Areas|e776d408-73a8-4674-b578-c3fbd479a3c9|
+| Georgia  |Slope in Forested Areas|814e4fd9-6b82-4482-95a2-ffb30935b577|
+| Georgia  |Hazard Risk in Forested Areas|f42aa3d7-d33b-4067-b2a6-5554e15092b1|
+| Georgia  |Tree Cover Loss by Dominant Driver|855691a2-6880-4e81-9da8-cd4fd61d6d38|
 
 1) **Liberia:**
 * Land Cover Composition
