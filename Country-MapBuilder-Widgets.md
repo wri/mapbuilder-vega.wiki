@@ -2,9 +2,9 @@ This page provides an overview of the country / national widgets which have been
 
 All widgets make use of the ArcGIS Proxy service developed in the GFW API, the proxy make calls to ArcGIS Server using the GFW geostore. The proxy fetches the geostore geometry, converts it ESRI JSON and projects it into Web Mercator projections and forwards the call to ArcGIS server. It returns the ArcGIS server response. In its current configuration, the proxy only supports making calls to the compute histogram endpoint in the GFW API. For more information on how to use the ArcGIS Proxy please consult the documentation on the proxy. https://github.com/gfw-api/arcgis-proxy
 
-All country analysis only require that MapBuilder pass a geostore to the analysis endpoint used in the Vega. Thus, these analysis do not include any uiparams or params. 
+All country analysis only require that MapBuilder pass a geostore to the analysis endpoint used in the Vega. Thus, these analysis do not include any uiparams or params. The 
 
-The tables below provide a summary of the country analysis which have been developed, the analysis name, and the Widget IDs for the Analysis and atlas where the custom widget is used.
+The tables below provide a summary of the country analysis which have been developed, the analysis name, and the Widget IDs for the Analysis and atlas where the custom widget is used. The Vega analysis configurations are also saved in this repository.
 
 | Country      |Atlas| Analysis             | WidgetID |
 | ----------- |---| --------------------- |----------|
