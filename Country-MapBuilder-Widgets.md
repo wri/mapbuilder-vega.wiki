@@ -19,21 +19,3 @@ The tables below provide a summary of the country analysis which have been devel
 | Georgia  |https://atlas.mepa.gov.ge/|Slope in Forested Areas|814e4fd9-6b82-4482-95a2-ffb30935b577|
 | Georgia  |https://atlas.mepa.gov.ge/|Hazard Risk in Forested Areas|f42aa3d7-d33b-4067-b2a6-5554e15092b1|
 | Georgia  |https://atlas.mepa.gov.ge/|Tree Cover Loss by Dominant Driver|855691a2-6880-4e81-9da8-cd4fd61d6d38|
-
-1) **Liberia:**
-* Land Cover Composition
-
-2) **Ethiopia** (Restoration Analysis)
-* Total Area with combined potential
-* Land use-land cover in areas with combined potential
-* Slope in areas with combined potential
-* Population density in areas with combined potential
-* Tree cover in areas with combined potential
-* Average annual rainfall in areas with combined potential
-
-3) **Georgia:**
-* Aspect in Forested Areas
-* Elevation in Forested Areas
-* Slope in Forested Areas
-* Hazard Risk in Forested Areas
-* Tree Cover Loss by Dominant Driver
