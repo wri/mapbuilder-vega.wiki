@@ -110,7 +110,7 @@ This widget is used by MapBuilder to calculate the number of GLAD Alerts per mon
 | API Widget Link |https://production-api.globalforestwatch.org/v1/dataset/4f633c1b-af4c-435a-af01-4bba913f5041/widget/0734ba0a-3a6c-4388-aa4a-5871791b1d1f|
 | VEGA Analysis Url|https://production-api.globalforestwatch.org/v1/glad-alerts?period=2016-01-01,2019-12-31&aggregate_values=true&aggregate_by=month|
 | Parameters to Pass|geostore|
-| Analysis Endpoint |https://production-api.globalforestwatch.org/v1/glad-alerts?period=2016-01-01,2019-12-31&aggregate_values=true&aggregate_by=month&geostore=30162bca77fb7d761578557e88fb9384
+| Analysis Endpoint |https://production-api.globalforestwatch.org/v1/glad-alerts?period=2016-01-01,2019-12-31&aggregate_values=false&geostore=30162bca77fb7d761578557e88fb9384
 
 #### GLAD Alerts Badge
 
