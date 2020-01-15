@@ -6,6 +6,8 @@ All country analysis only require that MapBuilder pass a geostore to the analysi
 
 The tables below provide a summary of the country analysis which have been developed, the analysis name, and the Widget IDs for the Analysis and atlas where the custom widget is used. The Vega analysis configurations are also saved in this repository.
 
+Generally, widgets related to the same country project are organized under a single dataset. 
+
 | Country      |Atlas| Analysis             | WidgetID |
 | ----------- |---| --------------------- |----------|
 | Liberia     |https://lbr.forest-atlas.org/| Land Cover Composition (Liberia) |f870684d-e59f-413e-b4e6-21dd52937244|
