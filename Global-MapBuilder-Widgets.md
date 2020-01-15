@@ -100,7 +100,7 @@ This widget is used by MapBuilder to calculate the number of GLAD Alerts per mon
 
 #### GLAD Alerts per month average
 
-This widget is used by MapBuilder to calculate the number of GLAD Alerts per month. It requires that MapBuilder pass a geostore to the VEGA analysis url. This GLAD Alert widget is used for forest atlases countries where GLAD Alerts are available for 2015 - 2019 (i.e: Central Africa Congo Basin & Brazil).
+This widget is used by MapBuilder to calculate the number of GLAD Alerts per month. It requires that MapBuilder pass a geostore to the VEGA analysis url. This GLAD Alert widget is used for forest atlases countries where GLAD Alerts are starting in 2020 (i.e: Central Africa Congo Basin Forest Atlas & Brazil).
 
 | Widget Name     |GLADpermonthav.json|
 | -----------     |---|
